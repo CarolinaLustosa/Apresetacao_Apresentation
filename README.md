@@ -32,5 +32,5 @@ Estou trabalhando para evoluir esses estudos em projetos mais completos, com Spr
 
 ## Contato
 
-https://www.linkedin.com/in/carolina-lustosa/
+https://www.linkedin.com/in/carolina-lustosa/.
 Veja meus projetos e acompanhe minha evolução por aqui no GitHub.
