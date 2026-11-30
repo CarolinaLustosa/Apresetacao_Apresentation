@@ -17,7 +17,7 @@ Meu objetivo é me desenvolver como profissional de tecnologia, com foco em **Ba
 ## Tecnologias e conhecimentos
 
 - **Linguagens:** Java, JavaScript e C
-- **Back-end:** Node.js; retomando os estudos de Spring Boot com Java
+- **Back-end:** Node.js, Spring Boot com Java
 - **Front-end:** HTML5, CSS3 e React
 - **Bancos de dados:** SQL Server, MySQL e MariaDB
 - **Modelagem de dados:** modelagem, estruturação e implementação de bancos de dados
